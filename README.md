@@ -25,7 +25,7 @@
 </br>
 
 
-<img align="right" width="350" src="https://cdn.discordapp.com/attachments/1369581346787164213/1576302357438927088/325_20261128231816.png?ex=6b0c6d78&is=6b0b1bf8&hm=3a7643ec25cd5324da0a2484f28c00b69f3b74684b039e01bb37784c481c0a63&">
+<img align="right" width="325" src="https://cdn.discordapp.com/attachments/1369581346787164213/1576302357438927088/325_20261128231816.png?ex=6b0c6d78&is=6b0b1bf8&hm=3a7643ec25cd5324da0a2484f28c00b69f3b74684b039e01bb37784c481c0a63&">
 
 <br><br>
 
