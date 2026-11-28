@@ -3,7 +3,7 @@
 <div align="center">
 
 
-![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=saiiyori&label=stalkers&color=8C6489&style=plastic)
+![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=saiiyori&label=stalkers&color=d4dcc7&style=plastic)
 
 </div>
 </br>
@@ -32,9 +32,9 @@
 
 
  <h4>
- ⠀⠀⠀⠀⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Nothing+You+Could+Do&size=18&duration=3000&pause=2000&color=8C6489&lines=In+the+end,+it+was+meaningless.">
+ ⠀⠀⠀⠀⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Nothing+You+Could+Do&size=18&duration=3000&pause=2000&color=717482&lines=In+the+end,+it+was+meaningless.">
    </h4>
- <h4> ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Nothing+You+Could+Do&size=15&uration=3000&pause=2000&color=F0E0DF&lines=Does+that+fill+you+with+despair?">
+ <h4> ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Nothing+You+Could+Do&size=15&uration=3000&pause=2000&color=a7b8a9&lines=Does+that+fill+you+with+despair?">
  </h4>
 <br><br><br>
 
