@@ -15,7 +15,7 @@
 
    [ɑꞇɑ](https://saiiyori.atabook.org/) 
    [prɴѕ](https://pronouns.cc/@saiiyori)
-   [τⲅⲉⲉ](https://colormytree.me/2026/01M93DHD1SC4NTS57FASDS37JK)
+   [τⲅⲉⲉ](https://decomytree.net/t/ykftwwfq)
 </details>
 
 </div>
