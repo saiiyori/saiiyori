@@ -3,7 +3,7 @@
 <div align="center">
 
 
-![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=saiiyori&label=stalkers&color=633939&style=plastic)
+![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=saiiyori&label=booties&color=633939&style=plastic)
 
 </div>
 </br>
