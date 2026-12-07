@@ -3,7 +3,7 @@
 <div align="center">
 
 
-![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=saiiyori&label=stalkers&color=d4dcc7&style=plastic)
+![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=saiiyori&label=stalkers&color=633939&style=plastic)
 
 </div>
 </br>
@@ -25,16 +25,16 @@
 </br>
 
 
-<img align="right" width="325" src="https://cdn.discordapp.com/attachments/1369581346787164213/1576305689784094890/348_20261128233539.png?ex=6b0c7092&is=6b0b1f12&hm=9ce986ebfa15a3ef6adc4eb0528a94a31d84d8f2347484bcf0622286d022f8ed">
+<img align="right" width="325" src="https://cdn.discordapp.com/attachments/1369581346787164213/1579494663566528584/351_20261207184549.png?ex=6b180a89&is=6b16b909&hm=f18f84b2157a5e4229a6cbf59dcb2058b5b8690df4c779c215c5b54906997e40">
 
 <br><br>
 
 
 
  <h4>
- ⠀⠀⠀⠀⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Nothing+You+Could+Do&size=18&duration=3000&pause=2000&color=717482&lines=In+the+end,+it+was+meaningless.">
+ ⠀⠀⠀⠀⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Nothing+You+Could+Do&size=18&duration=3000&pause=2000&color=633939&lines=In+the+end,+it+was+meaningless.">
    </h4>
- <h4> ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Nothing+You+Could+Do&size=15&uration=3000&pause=2000&color=a7b8a9&lines=Does+that+fill+you+with+despair?">
+ <h4> ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Nothing+You+Could+Do&size=15&uration=3000&pause=2000&color=c4bdb6&lines=Does+that+fill+you+with+despair?">
  </h4>
 <br><br><br>
 
