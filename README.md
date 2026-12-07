@@ -11,7 +11,7 @@
 
  <div align="center">
 <details>
-  <summary><b>ㅤ𓇬ㅤ</b></summary>
+  <summary><b>ㅤ⚓︎ㅤ</b></summary>
 
    [ɑꞇɑ](https://saiiyori.atabook.org/) 
    [prɴѕ](https://pronouns.cc/@saiiyori)
