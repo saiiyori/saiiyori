@@ -33,7 +33,7 @@
  <h4>
  ⠀⠀⠀⠀⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Nothing+You+Could+Do&size=20&duration=3000&pause=2000&color=713e29&lines=In+the+end,+it+was+meaningless.">
    </h4>
- <h4> ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Nothing+You+Could+Do&size=25&uration=3000&pause=2000&color=c0bc81&lines=Does+that+fill+you+with+despair?">
+ <h4> ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Nothing+You+Could+Do&size=20&uration=3000&pause=2000&color=c0bc81&lines=Does+that+fill+you+with+despair?">
  </h4>
 <br><br><br>
 
