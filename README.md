@@ -3,7 +3,7 @@
 <div align="center">
 
 
-![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=saiiyori&label=culprits&color=bcbd82&style=plastic)
+![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=saiiyori&label=culprits&color=713e29&style=flat-square)
 
 </div>
 </br>
@@ -12,10 +12,9 @@
  <div align="center">
 <details>
   <summary><b>ㅤ♛ㅤ</b></summary>
-
-   [ɑꞇɑ](https://saiiyori.atabook.org/) 
-   [prɴѕ](https://pronouns.cc/@saiiyori)
-   [τⲅⲉⲉ](https://colormytree.me/2026/01M93DHD1SC4NTS57FASDS37JK)
+ 
+ <a href="https://github.com/pony-town-nominations">pony-town-nominations</a> ' <a href="https://github.com/marvelous-pt">marvelous-pt</a>
+   <br>  <a href="https://github.com/pt-fandom">pt-fandom</a> ' <a href="https://github.com/PT-OF-CHRISTMAS">PT-OF-CHRISTMAS</a>
 </details>
 
 </div>
@@ -32,9 +31,9 @@
 
 
  <h4>
- ⠀⠀⠀⠀⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Nothing+You+Could+Do&size=18&duration=3000&pause=2000&color=713e29&lines=In+the+end,+it+was+meaningless.">
+ ⠀⠀⠀⠀⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Nothing+You+Could+Do&size=20&duration=3000&pause=2000&color=713e29&lines=In+the+end,+it+was+meaningless.">
    </h4>
- <h4> ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Nothing+You+Could+Do&size=15&uration=3000&pause=2000&color=c0bc81&lines=Does+that+fill+you+with+despair?">
+ <h4> ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Nothing+You+Could+Do&size=25&uration=3000&pause=2000&color=c0bc81&lines=Does+that+fill+you+with+despair?">
  </h4>
 <br><br><br>
 
