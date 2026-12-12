@@ -39,6 +39,6 @@
  <img src="https://cdn.discordapp.com/attachments/1369581346787164213/1581200053408899093/361_20261212114423.png?ex=6b1e3ece&is=6b1ced4e&hm=fb96f862236f74e0b8d816940d0759a298a12c7a0076404f6df28ad22d0b2341&" width="300">
 </p>
 
-<br><br><br>
+<br>
 <br clear="right"/>
 </br>
