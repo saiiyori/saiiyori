@@ -11,7 +11,7 @@
 
  <div align="center">
 <details>
-  <summary><b>ㅤ♛ㅤ</b></summary>
+  <summary><b>  𖾕𖾝𖽙𖾟  </b></summary>
  
  <a href="https://github.com/pony-town-nominations">pt-nominations</a> ⸝⸝ <a href="https://github.com/marvelous-pt">marvelous-pt</a>
    <br>  <a href="https://github.com/pt-fandom">pt-fandom</a> ⸝⸝ <a href="https://github.com/PT-OF-CHRISTMAS">PT-OF-CHRISTMAS</a>
@@ -31,9 +31,9 @@
 
 
  <h4>
- ⠀⠀⠀⠀⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Nothing+You+Could+Do&size=15&duration=3000&pause=2000&color=713e29&lines=In+the+end,+it+was+meaningless.">
+ ⠀⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Nothing+You+Could+Do&size=15&duration=3000&pause=2000&color=713e29&lines=In+the+end,+it+was+meaningless.">
    </h4>
- <h4> ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Nothing+You+Could+Do&size=15&uration=3000&pause=2000&color=c0bc81&lines=Does+that+fill+you+with+despair?">
+ <h4> ⠀⠀⠀⠀⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Nothing+You+Could+Do&size=15&uration=3000&pause=2000&color=c0bc81&lines=Does+that+fill+you+with+despair?">
  </h4>
 <br><br><br>
 
