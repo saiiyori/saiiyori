@@ -31,7 +31,7 @@
 
 
  <h4>
- ⠀⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Bubblegum+Sans&size=20&duration=3000&pause=500&color=bfd4b3&lines=He's+the+luckiest+kid+in+the+world.;If+I+could+say+'shitballs'+to+the+principal,;I'd+be+soo+happy.">
+ ⠀⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Bubblegum+Sans&size=20&duration=3000&pause=500&color=93b47d&lines=He's+the+luckiest+kid+in+the+world.;If+I+could+say+'shitballs'+to+the+principal,;I'd+be+soo+happy.">
    </h4>
  
 
