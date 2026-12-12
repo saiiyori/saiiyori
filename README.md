@@ -33,9 +33,11 @@
  <h4>
  ⠀⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Bubblegum+Sans&size=20&duration=3000&pause=500&color=93b47d&lines=He's+the+luckiest+kid+in+the+world.;If+I+could+say+'shitballs'+to+the+principal,;I'd+be+soo+happy.">
    </h4>
- 
+   <br><br>
+   <p align="center">
 
-
+ <img src="https://cdn.discordapp.com/attachments/1369581346787164213/1581200053408899093/361_20261212114423.png?ex=6b1e3ece&is=6b1ced4e&hm=fb96f862236f74e0b8d816940d0759a298a12c7a0076404f6df28ad22d0b2341&" width="300">
+</p>
 
 <br><br><br>
 <br clear="right"/>
