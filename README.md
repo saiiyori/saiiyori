@@ -13,8 +13,8 @@
 <details>
   <summary><b>ㅤ♛ㅤ</b></summary>
  
- <a href="https://github.com/pony-town-nominations">pony-town-nominations</a> ' <a href="https://github.com/marvelous-pt">marvelous-pt</a>
-   <br>  <a href="https://github.com/pt-fandom">pt-fandom</a> ' <a href="https://github.com/PT-OF-CHRISTMAS">PT-OF-CHRISTMAS</a>
+ <a href="https://github.com/pony-town-nominations">pt-nominations</a> ⸝⸝ <a href="https://github.com/marvelous-pt">marvelous-pt</a>
+   <br>  <a href="https://github.com/pt-fandom">pt-fandom</a> ⸝⸝ <a href="https://github.com/PT-OF-CHRISTMAS">PT-OF-CHRISTMAS</a>
 </details>
 
 </div>
