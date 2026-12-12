@@ -36,7 +36,7 @@
    <br><br>
    <p align="center">
 
- <img src="https://cdn.discordapp.com/attachments/1369581346787164213/1581200053408899093/361_20261212114423.png?ex=6b1e3ece&is=6b1ced4e&hm=fb96f862236f74e0b8d816940d0759a298a12c7a0076404f6df28ad22d0b2341&" width="300">
+ <img src="https://cdn.discordapp.com/attachments/1369581346787164213/1581203104349552700/361_20261212115630.png?ex=6b1e41a5&is=6b1cf025&hm=3f4ac83d18fb1ab7b8e8f7894816f73197655eb552305c636e42a2472b370d42&" width="300">
 </p>
 
 <br>
