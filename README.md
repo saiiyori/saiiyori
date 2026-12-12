@@ -31,12 +31,12 @@
 
 
  <h4>
- ⠀⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Bubblegum+Sans&size=20&duration=3000&pause=500&color=93b47d&lines=He's+the+luckiest+kid+in+the+world.;If+I+could+say+'shitballs'+to+the+principal,;I'd+be+soo+happy.">
+ ⠀⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Bubblegum+Sans&size=20&duration=3000&pause=500&color=8fa582&lines=He's+the+luckiest+kid+in+the+world.;If+I+could+say+'shitballs'+to+the+principal,;I'd+be+soo+happy.">
    </h4>
    <br><br>
    <p align="center">
 
- <img src="https://cdn.discordapp.com/attachments/1369581346787164213/1581203104349552700/361_20261212115630.png?ex=6b1e41a5&is=6b1cf025&hm=3f4ac83d18fb1ab7b8e8f7894816f73197655eb552305c636e42a2472b370d42&" width="300">
+ <img src="https://cdn.discordapp.com/attachments/1369581346787164213/1581204397017534544/361_20261212120135.png?ex=6b1e42d9&is=6b1cf159&hm=1a684637315ec9db3212337732847180a2683f398e3e1f58235b74c1d5060d41" width="300">
 </p>
 
 <br>
