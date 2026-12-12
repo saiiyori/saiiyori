@@ -3,7 +3,7 @@
 <div align="center">
 
 
-![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=saiiyori&label=𝔠𝔲𝔩𝔭𝔯𝔦𝔱𝔰&color=713e29&style=flat-square)
+![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=saiiyori&label=.+˙𐃷˙+.&color=323242&style=for-the-badge)
 
 </div>
 </br>
@@ -24,7 +24,7 @@
 </br>
 
 
-<img align="right" width="325" src="https://cdn.discordapp.com/attachments/1369581346787164213/1580587550446198908/358_20261210191026.png?ex=6b1c045d&is=6b1ab2dd&hm=25850e099f55db1ab90d06c152c91421e05a05bd2bb896a2e5b87838a96416ba&">
+<img align="right" width="400" src="https://cdn.discordapp.com/attachments/1369581346787164213/1581176455201824808/360_20261212100938.png?ex=6b1e28d3&is=6b1cd753&hm=69d5c1edae533abb30871108070bc95aeb95d13f5a9ffa0304f4089f1f6a7009">
 
 <br><br>
 
