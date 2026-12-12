@@ -5,7 +5,7 @@
 
 ![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=saiiyori&label=.+˙𐃷˙+.&color=323242&style=for-the-badge)
 
-[新book](https://saiiyori.atabook.org/) ㅤㅤ𓂃ㅤㅤ [ᴛʀᴇᴇ](https://colormytree.me/2026/01M93DHD1SC4NTS57FASDS37JK)
+[新book](https://saiiyori.atabook.org/) ㅤㅤ+ㅤㅤ [ᴛʀᴇᴇ](https://colormytree.me/2026/01M93DHD1SC4NTS57FASDS37JK)
 </div>
 </br>
 </br>
