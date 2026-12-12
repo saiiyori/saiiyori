@@ -24,16 +24,16 @@
 </br>
 
 
-<img align="right" width="400" src="https://cdn.discordapp.com/attachments/1369581346787164213/1581176455201824808/360_20261212100938.png?ex=6b1e28d3&is=6b1cd753&hm=69d5c1edae533abb30871108070bc95aeb95d13f5a9ffa0304f4089f1f6a7009">
+<img align="right" width="380" src="https://cdn.discordapp.com/attachments/1369581346787164213/1581176455201824808/360_20261212100938.png?ex=6b1e28d3&is=6b1cd753&hm=69d5c1edae533abb30871108070bc95aeb95d13f5a9ffa0304f4089f1f6a7009">
 
 <br><br>
 
 
 
  <h4>
- ⠀⠀⠀⠀⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Nothing+You+Could+Do&size=10&duration=3000&pause=2000&color=713e29&lines=In+the+end,+it+was+meaningless.">
+ ⠀⠀⠀⠀⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Nothing+You+Could+Do&size=15&duration=3000&pause=2000&color=713e29&lines=In+the+end,+it+was+meaningless.">
    </h4>
- <h4> ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Nothing+You+Could+Do&size=10&uration=3000&pause=2000&color=c0bc81&lines=Does+that+fill+you+with+despair?">
+ <h4> ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Nothing+You+Could+Do&size=15&uration=3000&pause=2000&color=c0bc81&lines=Does+that+fill+you+with+despair?">
  </h4>
 <br><br><br>
 
