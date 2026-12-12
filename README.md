@@ -26,7 +26,7 @@
 
 <img align="right" width="380" src="https://cdn.discordapp.com/attachments/1369581346787164213/1581176455201824808/360_20261212100938.png?ex=6b1e28d3&is=6b1cd753&hm=69d5c1edae533abb30871108070bc95aeb95d13f5a9ffa0304f4089f1f6a7009">
 
-<br><br>
+<br><br><br><br><br>
 
 
 
@@ -35,7 +35,7 @@
    </h4>
  
 
-<br><br><br>
+
 
 <br><br><br>
 <br clear="right"/>
