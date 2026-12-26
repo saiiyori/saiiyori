@@ -3,7 +3,7 @@
 <div align="center">
 
 
-![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=saiiyori&label=.+˙𐃷˙+.&color=323242&style=for-the-badge)
+![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=saiiyori&label=.+˙𐃷˙+.&color=f21f36&style=for-the-badge)
 
 [新book](https://saiiyori.atabook.org/) 
 </div>
@@ -25,19 +25,19 @@
 </br>
 
 
-<img align="right" width="380" src="https://cdn.discordapp.com/attachments/1369581346787164213/1581176455201824808/360_20261212100938.png?ex=6b1e28d3&is=6b1cd753&hm=69d5c1edae533abb30871108070bc95aeb95d13f5a9ffa0304f4089f1f6a7009">
+<img align="right" width="380" src="https://cdn.discordapp.com/attachments/1369581346787164213/1586347754064449556/373_20261226163930.png?ex=6b30f8f9&is=6b2fa779&hm=81a9b9c91a4830fc7b90f54c96de6cb457fbedc87941162c45ef69c4f1258299">
 
 <br><br><br><br><br>
 
 
 
  <h4>
- ⠀⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Bubblegum+Sans&size=20&duration=3000&pause=500&color=8fa582&lines=He's+the+luckiest+kid+in+the+world.;If+I+could+say+'shitballs'+to+the+principal,;I'd+be+soo+happy.">
+ ⠀⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Bubblegum+Sans&size=20&duration=3000&pause=500&color=6d3546&lines=Stan,+I+can't+do+it+alone..;Please?">
    </h4>
-   <br><br>
+   <br><br> <br><br>
    <p align="center">
-
- <img src="https://cdn.discordapp.com/attachments/1369581346787164213/1581204397017534544/361_20261212120135.png?ex=6b1e42d9&is=6b1cf159&hm=1a684637315ec9db3212337732847180a2683f398e3e1f58235b74c1d5060d41" width="300">
+ <br><br> <br><br>  <br><br>
+ <img src="https://cdn.discordapp.com/attachments/1369581346787164213/1586318553760403518/IMG_7431.jpg?ex=6b30ddc7&is=6b2f8c47&hm=c0548872163ca59ab27df6ed5ca86fa0d3d1e494d39100e005a04dd921f0a500" width="100">
 </p>
 
 <br>
