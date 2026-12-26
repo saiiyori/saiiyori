@@ -32,7 +32,7 @@
 
 
  <h4>
- ⠀⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Bubblegum+Sans&size=20&duration=3000&pause=500&color=6d3546&lines=Stan,+I+can't+do+it+alone..;Please?">
+ ⠀       ⠀⠀<img src="https://readme-typing-svg.demolab.com?font=Bubblegum+Sans&size=20&duration=3000&pause=500&color=6d3546&lines=Stan,+I+can't+do+it+alone..;Please?">
    </h4>
    <br><br> <br><br>
    <p align="center">
