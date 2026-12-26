@@ -11,7 +11,7 @@
 </br>
 <p align="center">
 
- <img src="https://cdn.discordapp.com/attachments/1369581346787164213/1586318553760403518/IMG_7431.jpg?ex=6b30ddc7&is=6b2f8c47&hm=c0548872163ca59ab27df6ed5ca86fa0d3d1e494d39100e005a04dd921f0a500" width="150">
+ <img src="https://cdn.discordapp.com/attachments/1369581346787164213/1586318553760403518/IMG_7431.jpg?ex=6b30ddc7&is=6b2f8c47&hm=c0548872163ca59ab27df6ed5ca86fa0d3d1e494d39100e005a04dd921f0a500" width="100">
 
  </p>
 <div align="center">
