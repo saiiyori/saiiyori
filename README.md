@@ -37,7 +37,8 @@
   <summary><b>  𖾕𖾝𖽙𖾟  </b></summary>
  
  <a href="https://github.com/pony-town-nominations">pt-nominations</a>   ⸝ <a href="https://github.com/marvelous-pt">marvelous-pt</a>
-   <br>  <a href="https://github.com/pt-fandom">pt-fandom</a>    ⸝ <a href="https://github.com/PT-OF-CHRISTMAS">PT-OF-CHRISTMAS</a>
+   <br>  <a href="https://github.com/pt-fandom">pt-fandom</a>    ⸝ <a href="https://github.com/PT-OF-CHRISTMAS">PT-OF-CHRISTMAS</a>   ⸝
+   <a href="https://github.com/pt-everypony">pt-everypony</a>
 </details>
 
 </div>
